@@ -1,6 +1,6 @@
 # Mohamed Helmy
 
-**Backend Engineer | C# / ASP.NET Core | Node.js / NestJS**
+**Backend Engineer | C# / ASP.NET Core | Node.js / NestJS | Flutter mobile experience**
 
 I'm a backend engineer with 3.5 years in C#/ASP.NET Core and Node.js/NestJS, after 2.5 years in Flutter. I build booking, payment and delivery systems at Alexapps, where I'm the main backend developer on most of the client projects I work on.
 
@@ -13,6 +13,7 @@ Most of my work is in private client repositories, so here is a short summary:
 - **Sanwan**, e-commerce and delivery: real-time driver assignment that prevents two drivers from accepting the same order, and Al Rajhi payments verified on the server.
 - **Ezwah**, food ordering for four client apps: orders with partial returns, permissions, subscriptions and reports.
 - **Maharatona**, training-center marketplace: sole backend developer of the NestJS APIs for courses, orders, center wallets and discount codes.
+- **Mobile (Flutter):** main developer of the Vizage customer app (beauty-services booking), and built most of the Best Moment provider app (property booking).
 
 ## What I work with
 
